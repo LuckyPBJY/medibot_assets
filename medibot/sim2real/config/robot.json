@@ -1,0 +1,128 @@
+{
+  "reference_main_commit": "ab9c7b67c577ecfac2c182d27a181b0110514dee",
+  "urdf": "assets/urdf/medibot_ranger_openarm_scaled_075.urdf",
+  "physics": {
+    "dt": 0.0025,
+    "state_hz": 100,
+    "odom_hz": 50,
+    "spawn_z": 0.32337479285179466,
+    "contact_offset_m": 0.0005,
+    "solver_position_iterations": 64,
+    "solver_velocity_iterations": 16
+  },
+  "ros": {
+    "domain_id": 42,
+    "state_topic": "/medibot/sim/joint_states",
+    "command_topic": "/medibot/sim/joint_commands",
+    "command_timeout_s": 0.25,
+    "state_timeout_s": 0.25,
+    "clock_topic": "/clock"
+  },
+  "arms": {
+    "mode": "position",
+    "drive_type": "force",
+    "kp": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "kd": [
+      2.75,
+      2.5,
+      0.7,
+      0.4,
+      0.7,
+      0.6,
+      0.5
+    ],
+    "max_velocity_rad_s": 3.0,
+    "max_acceleration_rad_s2": null,
+    "initial_joint_position_rad": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "parameter_status": "Arm gains and teleop velocity match pinned main; no additional estimated acceleration ramp. Motor response remains unmeasured.",
+    "target_policy": "main_direct"
+  },
+  "gripper": {
+    "open_m": 0.044,
+    "closed_m": 0.0,
+    "max_velocity_m_s": 10.0,
+    "kp": 2832.2000000000003,
+    "kd": 56.644000000000005,
+    "force_limit_N": 333.0,
+    "mimic_frequency_hz": 0.0,
+    "parameter_status": "MIT motor gains mapped by virtual work through main linear angle/travel relation: linear gains = motor gains * (dtheta/dx)^2. Force/velocity limits from main hand URDF; not measured jaw force.",
+    "motor_kp": 5.0,
+    "motor_kd": 0.1,
+    "motor_open_rad": -1.0472,
+    "motor_closed_rad": 0.0,
+    "motor_radians_per_meter": 23.8,
+    "mimic_damping_ratio": 0.0,
+    "mimic_constraint": "hard; PhysX naturalFrequency=0 follows main URDF rigid mimic relation"
+  },
+  "base": {
+    "twist_policy": "ranger_main",
+    "max_linear_speed_m_s": 1.5,
+    "max_angular_speed_rad_s": 4.8,
+    "max_linear_acceleration_m_s2": null,
+    "max_angular_acceleration_rad_s2": null,
+    "command_timeout_s": 0.3,
+    "steering_velocity_rad_s": null,
+    "alignment_stop_rad": null,
+    "wheel_radius_m": 0.10037479285179467,
+    "model_wheelbase_m": 0.494,
+    "model_track_m": 0.37,
+    "hardware_driver_track_m": 0.364,
+    "driver_min_turn_radius_m": 0.47644,
+    "driver_max_steer_rad": 0.6981,
+    "steering_kp": 250.0,
+    "steering_kd": 25.0,
+    "steering_force_limit_Nm": 5.0,
+    "wheel_kd": 25.0,
+    "wheel_force_limit_Nm": 20.0,
+    "parameter_status": "Main driver limits/geometry are distinct from VR 0.1 m/s / 0.2 rad/s limits. Extra ROS acceleration/alignment filters removed. Physical CAD track remains 370 mm; control/odometry uses main nominal 364 mm. Wheel/steering gains and force limits are simulator estimates; firmware values unavailable.",
+    "hardware_driver_wheelbase_m": 0.494,
+    "driver_max_parallel_steer_rad": 1.57,
+    "simulation_fidelity": "functional equivalence accepted; closed firmware motor gains are not claimed as measured hardware values",
+    "reference_projects": [
+      "https://github.com/agilexrobotics/ugv_gazebo_sim/tree/9d7888affce35321c657c1c8528307f3115b9d41/ranger/four_ws_control",
+      "https://github.com/agilexrobotics/ranger_ros2",
+      "https://control.ros.org/humble/doc/ros2_controllers/steering_controllers_library/doc/userdoc.html"
+    ]
+  },
+  "frames": {
+    "odom": "odom",
+    "base": "base_link",
+    "ground_truth_world": "sim_world",
+    "ground_truth_child": "ground_truth_base_link",
+    "left_tcp": "openarm_left_hand_tcp",
+    "right_tcp": "openarm_right_hand_tcp"
+  },
+  "teleop": {
+    "scale_factor": 1.0,
+    "control_rate": 50.0,
+    "grip_threshold": 0.9,
+    "gripper_open_m": 0.044,
+    "gripper_closed_m": 0.0,
+    "hands_up_duration_s": 2.0,
+    "home_duration_s": 2.5,
+    "max_joint_vel_rad_s": 3.0,
+    "vr_pose_lpf": 0.5,
+    "grip_release_threshold": 0.55,
+    "engage_blend_s": 0.2,
+    "xr_publish_rate_hz": 60.0,
+    "base_linear_speed_m_s": 0.1,
+    "base_angular_speed_rad_s": 0.2,
+    "base_deadzone": 0.1
+  }
+}

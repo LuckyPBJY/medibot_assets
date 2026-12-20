@@ -1,0 +1,183 @@
+[
+  {
+    "asset": "assets/Hospital/Props/SM_HospitalBed_02d.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_HospitalBed_02d.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_HospitalBed_02d.usd",
+    "dependencies": [
+      "Materials/MI_Bed_01a.mdl",
+      "Materials/MI_Gurney_01a.mdl",
+      "Materials/Textures/TX_HospitalBed_02a_ALB.png",
+      "Materials/Textures/TX_HospitalBed_02a_NRM.png",
+      "Materials/Textures/TX_HospitalBed_02a_RMA.png",
+      "Materials/Textures/TX_HospitalBed_02b_ALB.png",
+      "Materials/Textures/TX_HospitalBed_02b_NRM.png",
+      "Materials/Textures/TX_HospitalBed_02b_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_BedSideTable_01b.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_BedSideTable_01b.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_BedSideTable_01b.usd",
+    "dependencies": [
+      "Materials/MI_WallShelfSet_01a.mdl",
+      "Materials/Textures/TX_BedSideTable_01a_ALB.png",
+      "Materials/Textures/TX_BedSideTable_01a_NRM.png",
+      "Materials/Textures/TX_BedSideTable_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_MedShelf_01d.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_MedShelf_01d.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_MedShelf_01d.usd",
+    "dependencies": [
+      "Materials/MI_MedShelf_01a.mdl",
+      "Materials/Textures/TX_Shelf_02a_ALB.png",
+      "Materials/Textures/TX_Shelf_02a_NRM.png",
+      "Materials/Textures/TX_Shelf_02a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_MedicalCabinet_01a.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_MedicalCabinet_01a.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_MedicalCabinet_01a.usd",
+    "dependencies": [
+      "Materials/MI_Cabinet_01a.mdl",
+      "Materials/MI_Shelf_Glass_07a.mdl",
+      "Materials/Textures/Desert_Outer_HDR.dds",
+      "Materials/Textures/TX_MedicalCabinet_01a_ALB.png",
+      "Materials/Textures/TX_MedicalCabinet_01a_NRM.png",
+      "Materials/Textures/TX_MedicalCabinet_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_Chair_01a.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_Chair_01a.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_Chair_01a.usd",
+    "dependencies": [
+      "Materials/MI_WallShelfSet_01a.mdl",
+      "Materials/Textures/TX_Chair_01a_ALB.png",
+      "Materials/Textures/TX_Chair_01a_NRM.png",
+      "Materials/Textures/TX_Chair_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": true
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_SupplyCart_01e.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_SupplyCart_01e.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_SupplyCart_01e.usd",
+    "dependencies": [
+      "Materials/MI_WallShelfSet_01a.mdl",
+      "Materials/Textures/TX_SupplyCart_01a_ALB.png",
+      "Materials/Textures/TX_SupplyCart_01a_NRM.png",
+      "Materials/Textures/TX_SupplyCart_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_Washbasin.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_Washbasin.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_Washbasin.usd",
+    "dependencies": [
+      "Materials/MI_ToiletProps.mdl",
+      "Materials/Textures/T_Washbasin_ao_r_m.png",
+      "Materials/Textures/T_Washbasin_bc.png",
+      "Materials/Textures/T_Washbasin_n.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_SoapDispenser_01a.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_SoapDispenser_01a.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_SoapDispenser_01a.usd",
+    "dependencies": [
+      "Materials/MI_WallShelfSet_01a.mdl",
+      "Materials/Textures/TX_SoapDispenser_01a_ALB.png",
+      "Materials/Textures/TX_SoapDispenser_01a_NRM.png",
+      "Materials/Textures/TX_SoapDispenser_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_Toweldispenser_01a.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_Toweldispenser_01a.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_Toweldispenser_01a.usd",
+    "dependencies": [
+      "Materials/MI_PaperTowels_01a.mdl",
+      "Materials/Textures/TX_Toweldispenser_01a_ALB.png",
+      "Materials/Textures/TX_Toweldispenser_01a_NRM.png",
+      "Materials/Textures/TX_Toweldispenser_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_TrashCan_02.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_TrashCan_02.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_TrashCan_02.usd",
+    "dependencies": [
+      "Materials/MI_ToiletProps.mdl",
+      "Materials/Textures/T_TrashCan_02_ao_r_m.png",
+      "Materials/Textures/T_TrashCan_02_bc.png",
+      "Materials/Textures/T_TrashCan_02_n.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_FirstAidKit_01a.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_FirstAidKit_01a.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_FirstAidKit_01a.usd",
+    "dependencies": [
+      "Materials/MI_Door_01a.mdl",
+      "Materials/Textures/TX_FirstAidKit_01a_ALB.png",
+      "Materials/Textures/TX_FirstAidKit_01a_NRM.png",
+      "Materials/Textures/TX_FirstAidKit_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_MedicalBox_01g.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_MedicalBox_01g.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_MedicalBox_01g.usd",
+    "dependencies": [
+      "Materials/MI_Door_01a.mdl",
+      "Materials/Textures/TX_MedicalBox_01a_ALB.png",
+      "Materials/Textures/TX_MedicalBox_01a_NRM.png",
+      "Materials/Textures/TX_MedicalBox_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_PillBottle_01t.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_PillBottle_01t.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_PillBottle_01t.usd",
+    "dependencies": [
+      "Materials/MI_SupplyCart_01a.mdl",
+      "Materials/Textures/TX_PillBottles_01a_ALB.png",
+      "Materials/Textures/TX_PillBottles_01a_NRM.png",
+      "Materials/Textures/TX_PillBottles_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/Hospital/Props/SM_WheelChair_01a.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/Environments/Hospital/Props/SM_WheelChair_01a.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/Isaac-5.0/Isaac/Environments/Hospital/Props/SM_WheelChair_01a.usd",
+    "dependencies": [
+      "Materials/MI_WheelChair_01a.mdl",
+      "Materials/Textures/TX_WheelChair_01a_ALB.png",
+      "Materials/Textures/TX_WheelChair_01a_NRM.png",
+      "Materials/Textures/TX_WheelChair_01a_RMA.png"
+    ],
+    "used_in_current_low_furniture_revision": false
+  },
+  {
+    "asset": "assets/F_Medical_01/F_Medical_01.usd",
+    "source": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.0/Isaac/People/Characters/F_Medical_01/F_Medical_01.usd",
+    "cached_source": "/home/fsh/zhaohao/IsaacSim-5.0.0/Medibot/patient_room_assets/Isaac/People/Characters/F_Medical_01",
+    "notes": "NVIDIA rigged character; reposed and clothing recolored for patient role.",
+    "used_in_current_low_furniture_revision": true
+  }
+]

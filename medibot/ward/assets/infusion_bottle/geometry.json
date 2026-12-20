@@ -1,0 +1,20 @@
+{
+  "parameter_sha256": "1b1e879bfd2147d927336973006db383dac25830f69f9614a5297d24a2b80254",
+  "parameters": {
+    "body_flat_half_thickness_m": 0.021,
+    "body_radius_m": 0.023,
+    "ring_major_radius_m": 0.0195,
+    "ring_tube_radius_m": 0.0025,
+    "ring_center_z_m": -0.07,
+    "ring_outer_diameter_m": 0.044,
+    "ring_inner_diameter_m": 0.034,
+    "cap_tip_z_m": 0.0845,
+    "mass_kg": 0.12,
+    "ring_collision_segments": 32
+  },
+  "watertight": true,
+  "connected_components": 1,
+  "euler_number": 0,
+  "ring_is_boolean_union_with_body": true,
+  "volume_m3": 0.00018097124427553
+}

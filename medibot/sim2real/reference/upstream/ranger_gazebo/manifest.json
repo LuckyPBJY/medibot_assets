@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/agilexrobotics/ugv_gazebo_sim",
+  "commit": "9d7888affce35321c657c1c8528307f3115b9d41",
+  "files": [
+    {
+      "file": "ranger_mini_joint.yaml",
+      "source": "https://raw.githubusercontent.com/agilexrobotics/ugv_gazebo_sim/9d7888affce35321c657c1c8528307f3115b9d41/ranger/ranger_mini/config/ranger_mini_joint.yaml",
+      "sha256": "006cca44e3ca2389a663c42cfa1d3e17b29ddaa3f959336c25d98cb67f583fbc"
+    },
+    {
+      "file": "ranger_mini_gazebo.xacro",
+      "source": "https://raw.githubusercontent.com/agilexrobotics/ugv_gazebo_sim/9d7888affce35321c657c1c8528307f3115b9d41/ranger/ranger_mini/urdf/ranger_mini_gazebo.xacro",
+      "sha256": "1eb0476dd67cfbf5eaa656224aa549ec40e6870b23aeab1f00081e85493000ee"
+    },
+    {
+      "file": "gazebo.xacro",
+      "source": "https://raw.githubusercontent.com/agilexrobotics/ugv_gazebo_sim/9d7888affce35321c657c1c8528307f3115b9d41/ranger/ranger_mini/urdf/gazebo.xacro",
+      "sha256": "130b8eeba4411a61e3af80fe69e383c63d0e2a5402c89d7da27f792a016313af"
+    },
+    {
+      "file": "robot_control.py",
+      "source": "https://raw.githubusercontent.com/agilexrobotics/ugv_gazebo_sim/9d7888affce35321c657c1c8528307f3115b9d41/ranger/four_ws_control/scripts/robot_control.py",
+      "sha256": "c54fe7880209e3283aa8ca390909bc4f83b540f3f7e2b26d5691997ebe6873f1"
+    }
+  ]
+}

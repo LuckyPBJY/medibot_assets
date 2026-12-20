@@ -1,0 +1,85 @@
+{
+  "downloaded_at_utc": "2026-11-06T15:15:58.645624+00:00",
+  "source_repository": "https://github.com/enactic/openarm_hardware",
+  "release": "1.1.0",
+  "source_commit": "07299c340bc676771e1e7c041ae4badfda430d3b",
+  "release_url": "https://github.com/enactic/openarm_hardware/releases/tag/1.1.0",
+  "archive_url": "https://github.com/enactic/openarm_hardware/releases/download/1.1.0/openarm-hardware-1.1.0.tar.gz",
+  "archive_expected_sha256": "3000b952fe660248be36eb83b1648a855e5cf33ab7a5d47a888323d2340495f6",
+  "archive_checksum_verified": true,
+  "original_files_unmodified": true,
+  "units": "millimetres",
+  "metre_mesh_scale": 0.001,
+  "license": "CERN-OHL-S-2.0",
+  "urdf_modified": false,
+  "files": [
+    {
+      "file": "LICENSE.txt",
+      "bytes": 13419,
+      "sha256": "253ad3f89603e728abfa60c36fbcaf8225cf55c1eab12725f19fb3d74d647f3a"
+    },
+    {
+      "file": "wrist-camera_D405.step",
+      "bytes": 170053,
+      "sha256": "b2adec39655dd51156c5f76a4124b659c6ffbbe753aaf06b0b015a0f31fe1ef0",
+      "official_google_drive_file_url": "https://drive.google.com/file/d/1oVVUoq3vPl0hfez1WDq781YVVK8rTGQ7/view"
+    },
+    {
+      "file": "wrist-camera_D405.stl",
+      "bytes": 1440917,
+      "sha256": "200d489aef899c25b854fc057f86c9a13c87786cecbb05afa77512196987efbd",
+      "triangles": 5510,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -22.55,
+          -99.99647,
+          -15.44016
+        ],
+        [
+          22.55,
+          -25.36237,
+          29.95289
+        ]
+      ],
+      "extents_mm": [
+        45.1,
+        74.6341,
+        45.39305
+      ],
+      "official_google_drive_file_url": "https://drive.google.com/file/d/1y5lI8HM87XpVnu0ieSE1wEE5utOJdCCx/view"
+    },
+    {
+      "file": "wrist-camera_base.step",
+      "bytes": 108651,
+      "sha256": "f7ebeb299c131e806d5db1a7b48f47f60e46463132cc405065dfc4b985a438ac",
+      "official_google_drive_file_url": "https://drive.google.com/file/d/1JAFG3-KrB4z2YvameUwCUm-pMmt_LpaM/view"
+    },
+    {
+      "file": "wrist-camera_base.stl",
+      "bytes": 711645,
+      "sha256": "9c62d0e6b03ac9aa8124b0729be3d236621be4a7c869fff33826e9645e08e30b",
+      "triangles": 2756,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -84.05798,
+          -48.5,
+          0.0
+        ],
+        [
+          84.05798,
+          28.47117,
+          26.0
+        ]
+      ],
+      "extents_mm": [
+        168.11596,
+        76.97117,
+        26.0
+      ],
+      "official_google_drive_file_url": "https://drive.google.com/file/d/1iF1S-0hFS_6M179YvXqHO02KQAFuzzlh/view"
+    }
+  ],
+  "extracted_files_match_official_archive": true
+}

@@ -1,0 +1,124 @@
+{
+  "reference_main_commit": "ab9c7b67c577ecfac2c182d27a181b0110514dee",
+  "before_urdf_sha256": "f1cdb49514bf4e384b27dc0df5190396b1a7c26623c7f869cde4e7bef4b0809d",
+  "after_urdf_sha256": "5b6529d226112c677d7d4902833485f79843bfc4de406da8e1c24dfff92e3058",
+  "restored_links": [
+    {
+      "link": "openarm_left_link0",
+      "old_mass_kg": 1.15212517437,
+      "main_mass_kg": 1.1432284943239561
+    },
+    {
+      "link": "openarm_left_link1",
+      "old_mass_kg": 1.15055300441,
+      "main_mass_kg": 1.1416684646202298
+    },
+    {
+      "link": "openarm_left_link2",
+      "old_mass_kg": 0.279668870201,
+      "main_mass_kg": 0.2775092746011571
+    },
+    {
+      "link": "openarm_left_link3",
+      "old_mass_kg": 1.082220214,
+      "main_mass_kg": 1.073863338202347
+    },
+    {
+      "link": "openarm_left_link4",
+      "old_mass_kg": 0.639793928433,
+      "main_mass_kg": 0.6348534566833373
+    },
+    {
+      "link": "openarm_left_link5",
+      "old_mass_kg": 0.620449900294,
+      "main_mass_kg": 0.6156588026168502
+    },
+    {
+      "link": "openarm_left_link6",
+      "old_mass_kg": 0.378122626079,
+      "main_mass_kg": 0.375202773187987
+    },
+    {
+      "link": "openarm_left_link7",
+      "old_mass_kg": 0.368825191083,
+      "main_mass_kg": 0.3659771327380578
+    },
+    {
+      "link": "openarm_left_hand",
+      "old_mass_kg": 0.352723723237,
+      "main_mass_kg": 0.35
+    },
+    {
+      "link": "openarm_left_left_finger",
+      "old_mass_kg": 0.0363058059032,
+      "main_mass_kg": 0.03602545343277134
+    },
+    {
+      "link": "openarm_left_right_finger",
+      "old_mass_kg": 0.0363058059032,
+      "main_mass_kg": 0.03602545343277134
+    },
+    {
+      "link": "openarm_right_link0",
+      "old_mass_kg": 1.15212517437,
+      "main_mass_kg": 1.1432284943239561
+    },
+    {
+      "link": "openarm_right_link1",
+      "old_mass_kg": 1.15055300441,
+      "main_mass_kg": 1.1416684646202298
+    },
+    {
+      "link": "openarm_right_link2",
+      "old_mass_kg": 0.279668870201,
+      "main_mass_kg": 0.2775092746011571
+    },
+    {
+      "link": "openarm_right_link3",
+      "old_mass_kg": 1.082220214,
+      "main_mass_kg": 1.073863338202347
+    },
+    {
+      "link": "openarm_right_link4",
+      "old_mass_kg": 0.639793928433,
+      "main_mass_kg": 0.6348534566833373
+    },
+    {
+      "link": "openarm_right_link5",
+      "old_mass_kg": 0.620449900294,
+      "main_mass_kg": 0.6156588026168502
+    },
+    {
+      "link": "openarm_right_link6",
+      "old_mass_kg": 0.378122626079,
+      "main_mass_kg": 0.375202773187987
+    },
+    {
+      "link": "openarm_right_link7",
+      "old_mass_kg": 0.368825191083,
+      "main_mass_kg": 0.3659771327380578
+    },
+    {
+      "link": "openarm_right_hand",
+      "old_mass_kg": 0.352723723237,
+      "main_mass_kg": 0.35
+    },
+    {
+      "link": "openarm_right_left_finger",
+      "old_mass_kg": 0.0363058059032,
+      "main_mass_kg": 0.03602545343277134
+    },
+    {
+      "link": "openarm_right_right_finger",
+      "old_mass_kg": 0.0363058059032,
+      "main_mass_kg": 0.03602545343277134
+    }
+  ],
+  "finger_limits": {
+    "lower_m": 0.0,
+    "upper_m": 0.044,
+    "velocity_m_s": 10.0,
+    "effort_N": 333.0
+  },
+  "geometry_axes_visuals_and_collisions_unchanged": true
+}

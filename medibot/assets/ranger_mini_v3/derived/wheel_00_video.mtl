@@ -1,0 +1,5 @@
+newmtl rubber_black
+Kd 0.01 0.011 0.012
+Ks 0.005 0.005 0.005
+Ns 12
+d 1

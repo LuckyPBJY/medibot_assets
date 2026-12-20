@@ -1,0 +1,274 @@
+{
+  "reference_main_commit": "ab9c7b67c577ecfac2c182d27a181b0110514dee",
+  "matched_source_parameters": {
+    "commit": "ab9c7b67c577ecfac2c182d27a181b0110514dee",
+    "gains": {
+      "kp": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "kd": [
+        2.75,
+        2.5,
+        0.7,
+        0.4,
+        0.7,
+        0.6,
+        0.5
+      ]
+    },
+    "teleop": {
+      "scale_factor": 1.0,
+      "control_rate": 50.0,
+      "grip_threshold": 0.9,
+      "gripper_open_m": 0.044,
+      "gripper_closed_m": 0.0,
+      "hands_up_duration_s": 2.0,
+      "home_duration_s": 2.5,
+      "max_joint_vel_rad_s": 3.0,
+      "vr_pose_lpf": 0.5,
+      "grip_release_threshold": 0.55,
+      "engage_blend_s": 0.2,
+      "xr_publish_rate_hz": 60.0
+    },
+    "base_teleop": {
+      "linear_speed": 0.1,
+      "angular_speed": 0.2,
+      "deadzone": 0.1
+    },
+    "ranger": {
+      "track": 0.364,
+      "wheelbase": 0.494,
+      "max_linear_speed": 1.5,
+      "max_angular_speed": 4.8,
+      "max_speed_cmd": 10.0,
+      "max_steer_angle_central": 0.4782,
+      "max_steer_angle_parallel": 1.57,
+      "max_round_angle": 0.935671,
+      "min_turn_radius": 0.47644,
+      "max_steer_angle_ackermann": 0.6981
+    },
+    "gripper": {
+      "open_m": 0.044,
+      "closed_m": 0.0,
+      "motor_kp": 5.0,
+      "motor_kd": 0.1,
+      "motor_open_rad": -1.0472,
+      "motor_closed_rad": 0.0,
+      "motor_radians_per_meter": 23.8,
+      "kp": 2832.2000000000003,
+      "kd": 56.644000000000005,
+      "force_limit_N": 333.0,
+      "max_velocity_m_s": 10.0
+    },
+    "controller_config": {
+      "controller_manager": {
+        "ros__parameters": {
+          "update_rate": 100,
+          "joint_state_broadcaster": {
+            "type": "joint_state_broadcaster/JointStateBroadcaster"
+          },
+          "left_forward_position_controller": {
+            "type": "forward_command_controller/ForwardCommandController"
+          },
+          "left_forward_velocity_controller": {
+            "type": "forward_command_controller/ForwardCommandController"
+          },
+          "left_joint_trajectory_controller": {
+            "type": "joint_trajectory_controller/JointTrajectoryController"
+          },
+          "left_gripper_controller": {
+            "type": "position_controllers/GripperActionController"
+          },
+          "right_forward_position_controller": {
+            "type": "forward_command_controller/ForwardCommandController"
+          },
+          "right_forward_velocity_controller": {
+            "type": "forward_command_controller/ForwardCommandController"
+          },
+          "right_joint_trajectory_controller": {
+            "type": "joint_trajectory_controller/JointTrajectoryController"
+          },
+          "right_gripper_controller": {
+            "type": "position_controllers/GripperActionController"
+          }
+        }
+      },
+      "left_forward_position_controller": {
+        "ros__parameters": {
+          "joints": [
+            "openarm_left_joint1",
+            "openarm_left_joint2",
+            "openarm_left_joint3",
+            "openarm_left_joint4",
+            "openarm_left_joint5",
+            "openarm_left_joint6",
+            "openarm_left_joint7"
+          ],
+          "interface_name": "position",
+          "command_interfaces": [
+            "position"
+          ],
+          "state_interfaces": [
+            "position"
+          ]
+        }
+      },
+      "left_forward_velocity_controller": {
+        "ros__parameters": {
+          "joints": [
+            "openarm_left_joint1",
+            "openarm_left_joint2",
+            "openarm_left_joint3",
+            "openarm_left_joint4",
+            "openarm_left_joint5",
+            "openarm_left_joint6",
+            "openarm_left_joint7"
+          ],
+          "interface_name": "velocity",
+          "command_interfaces": [
+            "velocity"
+          ],
+          "state_interfaces": [
+            "velocity"
+          ]
+        }
+      },
+      "left_joint_trajectory_controller": {
+        "ros__parameters": {
+          "joints": [
+            "openarm_left_joint1",
+            "openarm_left_joint2",
+            "openarm_left_joint3",
+            "openarm_left_joint4",
+            "openarm_left_joint5",
+            "openarm_left_joint6",
+            "openarm_left_joint7"
+          ],
+          "interface_name": "position",
+          "command_interfaces": [
+            "position"
+          ],
+          "state_interfaces": [
+            "position"
+          ],
+          "state_publish_rate": 50.0,
+          "action_monitor_rate": 50.0,
+          "allow_partial_joints_goal": false,
+          "constraints": {
+            "stopped_velocity_tolerance": 0.01,
+            "goal_time": 0.0
+          }
+        }
+      },
+      "left_gripper_controller": {
+        "ros__parameters": {
+          "joint": "openarm_left_finger_joint1",
+          "command_interfaces": [
+            "position"
+          ],
+          "state_interfaces": [
+            "position"
+          ]
+        }
+      },
+      "right_forward_position_controller": {
+        "ros__parameters": {
+          "joints": [
+            "openarm_right_joint1",
+            "openarm_right_joint2",
+            "openarm_right_joint3",
+            "openarm_right_joint4",
+            "openarm_right_joint5",
+            "openarm_right_joint6",
+            "openarm_right_joint7"
+          ],
+          "interface_name": "position",
+          "command_interfaces": [
+            "position"
+          ],
+          "state_interfaces": [
+            "position"
+          ]
+        }
+      },
+      "right_forward_velocity_controller": {
+        "ros__parameters": {
+          "joints": [
+            "openarm_right_joint1",
+            "openarm_right_joint2",
+            "openarm_right_joint3",
+            "openarm_right_joint4",
+            "openarm_right_joint5",
+            "openarm_right_joint6",
+            "openarm_right_joint7"
+          ],
+          "interface_name": "velocity",
+          "command_interfaces": [
+            "velocity"
+          ],
+          "state_interfaces": [
+            "velocity"
+          ]
+        }
+      },
+      "right_joint_trajectory_controller": {
+        "ros__parameters": {
+          "joints": [
+            "openarm_right_joint1",
+            "openarm_right_joint2",
+            "openarm_right_joint3",
+            "openarm_right_joint4",
+            "openarm_right_joint5",
+            "openarm_right_joint6",
+            "openarm_right_joint7"
+          ],
+          "interface_name": "position",
+          "command_interfaces": [
+            "position"
+          ],
+          "state_interfaces": [
+            "position"
+          ],
+          "state_publish_rate": 50.0,
+          "action_monitor_rate": 50.0,
+          "allow_partial_joints_goal": false,
+          "constraints": {
+            "stopped_velocity_tolerance": 0.01,
+            "goal_time": 0.0
+          }
+        }
+      },
+      "right_gripper_controller": {
+        "ros__parameters": {
+          "joint": "openarm_right_finger_joint1",
+          "command_interfaces": [
+            "position"
+          ],
+          "state_interfaces": [
+            "position"
+          ]
+        }
+      }
+    }
+  },
+  "physical_geometry_preserved": true,
+  "physical_track_m": 0.37,
+  "driver_track_m": 0.364,
+  "intentional_simulation_adaptations": [
+    "ROS simulation time and physical engine settings",
+    "Input heartbeat and timeout stop",
+    "Hold pose on startup; explicit X/A setup",
+    "Physical single-publisher joint state bridge"
+  ],
+  "unidentified_hardware_parameters": [
+    "Chassis wheel/steering motor gains, force limits and actuator response",
+    "Actual effective rolling radius and CAD/driver track discrepancy",
+    "Actual gripper nonlinear linkage and jaw force; main mapping itself is approximate"
+  ]
+}

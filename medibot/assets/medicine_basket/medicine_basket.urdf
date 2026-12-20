@@ -1,0 +1,2143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="medicine_basket">
+  <link name="basket_link">
+    <inertial>
+      <origin xyz="6.554597640793127e-05 -0.0013849673448475196 0.04547542763374068" rpy="0 0 0" />
+      <mass value=".12" />
+      <inertia ixx="0.00043400554141703507" ixy="2.234030246388848e-08" ixz="3.4588948163383185e-07" iyy="0.0005724767244155802" iyz="2.8192817750703575e-05" izz="0.0005667496588318096" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/medicine_basket.stl" />
+      </geometry>
+      <material name="white_plastic">
+        <color rgba="0.82 0.84 0.83 1" />
+      </material>
+    </visual>
+    <visual name="side_print">
+      <geometry>
+        <mesh filename="meshes/side_label.dae" />
+      </geometry>
+    </visual>
+    <collision name="Floor">
+      <geometry>
+        <mesh filename="meshes/Floor.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_00">
+      <geometry>
+        <mesh filename="meshes/FloorLip_00.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_01">
+      <geometry>
+        <mesh filename="meshes/FloorLip_01.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_02">
+      <geometry>
+        <mesh filename="meshes/FloorLip_02.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_03">
+      <geometry>
+        <mesh filename="meshes/FloorLip_03.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_04">
+      <geometry>
+        <mesh filename="meshes/FloorLip_04.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_05">
+      <geometry>
+        <mesh filename="meshes/FloorLip_05.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_06">
+      <geometry>
+        <mesh filename="meshes/FloorLip_06.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_07">
+      <geometry>
+        <mesh filename="meshes/FloorLip_07.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_08">
+      <geometry>
+        <mesh filename="meshes/FloorLip_08.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_09">
+      <geometry>
+        <mesh filename="meshes/FloorLip_09.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_10">
+      <geometry>
+        <mesh filename="meshes/FloorLip_10.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_11">
+      <geometry>
+        <mesh filename="meshes/FloorLip_11.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_12">
+      <geometry>
+        <mesh filename="meshes/FloorLip_12.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_13">
+      <geometry>
+        <mesh filename="meshes/FloorLip_13.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_14">
+      <geometry>
+        <mesh filename="meshes/FloorLip_14.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_15">
+      <geometry>
+        <mesh filename="meshes/FloorLip_15.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_16">
+      <geometry>
+        <mesh filename="meshes/FloorLip_16.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_17">
+      <geometry>
+        <mesh filename="meshes/FloorLip_17.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_18">
+      <geometry>
+        <mesh filename="meshes/FloorLip_18.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_19">
+      <geometry>
+        <mesh filename="meshes/FloorLip_19.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_20">
+      <geometry>
+        <mesh filename="meshes/FloorLip_20.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_21">
+      <geometry>
+        <mesh filename="meshes/FloorLip_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_22">
+      <geometry>
+        <mesh filename="meshes/FloorLip_22.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_23">
+      <geometry>
+        <mesh filename="meshes/FloorLip_23.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_24">
+      <geometry>
+        <mesh filename="meshes/FloorLip_24.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_25">
+      <geometry>
+        <mesh filename="meshes/FloorLip_25.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_26">
+      <geometry>
+        <mesh filename="meshes/FloorLip_26.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_27">
+      <geometry>
+        <mesh filename="meshes/FloorLip_27.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_28">
+      <geometry>
+        <mesh filename="meshes/FloorLip_28.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_29">
+      <geometry>
+        <mesh filename="meshes/FloorLip_29.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_30">
+      <geometry>
+        <mesh filename="meshes/FloorLip_30.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_31">
+      <geometry>
+        <mesh filename="meshes/FloorLip_31.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_32">
+      <geometry>
+        <mesh filename="meshes/FloorLip_32.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_33">
+      <geometry>
+        <mesh filename="meshes/FloorLip_33.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_34">
+      <geometry>
+        <mesh filename="meshes/FloorLip_34.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_35">
+      <geometry>
+        <mesh filename="meshes/FloorLip_35.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_36">
+      <geometry>
+        <mesh filename="meshes/FloorLip_36.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_37">
+      <geometry>
+        <mesh filename="meshes/FloorLip_37.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_38">
+      <geometry>
+        <mesh filename="meshes/FloorLip_38.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_39">
+      <geometry>
+        <mesh filename="meshes/FloorLip_39.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_40">
+      <geometry>
+        <mesh filename="meshes/FloorLip_40.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_41">
+      <geometry>
+        <mesh filename="meshes/FloorLip_41.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_42">
+      <geometry>
+        <mesh filename="meshes/FloorLip_42.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_43">
+      <geometry>
+        <mesh filename="meshes/FloorLip_43.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_44">
+      <geometry>
+        <mesh filename="meshes/FloorLip_44.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_45">
+      <geometry>
+        <mesh filename="meshes/FloorLip_45.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_46">
+      <geometry>
+        <mesh filename="meshes/FloorLip_46.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_47">
+      <geometry>
+        <mesh filename="meshes/FloorLip_47.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_48">
+      <geometry>
+        <mesh filename="meshes/FloorLip_48.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_49">
+      <geometry>
+        <mesh filename="meshes/FloorLip_49.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_50">
+      <geometry>
+        <mesh filename="meshes/FloorLip_50.stl" />
+      </geometry>
+    </collision>
+    <collision name="FloorLip_51">
+      <geometry>
+        <mesh filename="meshes/FloorLip_51.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_00">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_00.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_01">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_01.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_02">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_02.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_03">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_03.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_04">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_04.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_05">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_05.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_06">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_06.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_07">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_07.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_08">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_08.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_09">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_09.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_10">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_10.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_11">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_11.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_12">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_12.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_13">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_13.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_14">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_14.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_15">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_15.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_16">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_16.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_17">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_17.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_18">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_18.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_19">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_19.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_20">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_20.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_21">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_22">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_22.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_23">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_23.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_24">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_24.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_25">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_25.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_26">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_26.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_27">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_27.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_28">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_28.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_29">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_29.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_30">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_30.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_31">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_31.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_32">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_32.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_33">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_33.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_34">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_34.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_35">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_35.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_36">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_36.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_37">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_37.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_38">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_38.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_39">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_39.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_40">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_40.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_41">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_41.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_42">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_42.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_43">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_43.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_44">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_44.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_45">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_45.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_46">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_46.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_47">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_47.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_48">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_48.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_49">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_49.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_50">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_50.stl" />
+      </geometry>
+    </collision>
+    <collision name="UpperSolidWall_51">
+      <geometry>
+        <mesh filename="meshes/UpperSolidWall_51.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_00">
+      <geometry>
+        <mesh filename="meshes/ThinRim_00.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_01">
+      <geometry>
+        <mesh filename="meshes/ThinRim_01.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_02">
+      <geometry>
+        <mesh filename="meshes/ThinRim_02.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_03">
+      <geometry>
+        <mesh filename="meshes/ThinRim_03.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_04">
+      <geometry>
+        <mesh filename="meshes/ThinRim_04.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_05">
+      <geometry>
+        <mesh filename="meshes/ThinRim_05.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_06">
+      <geometry>
+        <mesh filename="meshes/ThinRim_06.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_07">
+      <geometry>
+        <mesh filename="meshes/ThinRim_07.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_08">
+      <geometry>
+        <mesh filename="meshes/ThinRim_08.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_09">
+      <geometry>
+        <mesh filename="meshes/ThinRim_09.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_10">
+      <geometry>
+        <mesh filename="meshes/ThinRim_10.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_11">
+      <geometry>
+        <mesh filename="meshes/ThinRim_11.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_12">
+      <geometry>
+        <mesh filename="meshes/ThinRim_12.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_13">
+      <geometry>
+        <mesh filename="meshes/ThinRim_13.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_14">
+      <geometry>
+        <mesh filename="meshes/ThinRim_14.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_15">
+      <geometry>
+        <mesh filename="meshes/ThinRim_15.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_16">
+      <geometry>
+        <mesh filename="meshes/ThinRim_16.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_17">
+      <geometry>
+        <mesh filename="meshes/ThinRim_17.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_18">
+      <geometry>
+        <mesh filename="meshes/ThinRim_18.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_19">
+      <geometry>
+        <mesh filename="meshes/ThinRim_19.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_20">
+      <geometry>
+        <mesh filename="meshes/ThinRim_20.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_21">
+      <geometry>
+        <mesh filename="meshes/ThinRim_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_22">
+      <geometry>
+        <mesh filename="meshes/ThinRim_22.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_23">
+      <geometry>
+        <mesh filename="meshes/ThinRim_23.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_24">
+      <geometry>
+        <mesh filename="meshes/ThinRim_24.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_25">
+      <geometry>
+        <mesh filename="meshes/ThinRim_25.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_26">
+      <geometry>
+        <mesh filename="meshes/ThinRim_26.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_27">
+      <geometry>
+        <mesh filename="meshes/ThinRim_27.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_28">
+      <geometry>
+        <mesh filename="meshes/ThinRim_28.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_29">
+      <geometry>
+        <mesh filename="meshes/ThinRim_29.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_30">
+      <geometry>
+        <mesh filename="meshes/ThinRim_30.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_31">
+      <geometry>
+        <mesh filename="meshes/ThinRim_31.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_32">
+      <geometry>
+        <mesh filename="meshes/ThinRim_32.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_33">
+      <geometry>
+        <mesh filename="meshes/ThinRim_33.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_34">
+      <geometry>
+        <mesh filename="meshes/ThinRim_34.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_35">
+      <geometry>
+        <mesh filename="meshes/ThinRim_35.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_36">
+      <geometry>
+        <mesh filename="meshes/ThinRim_36.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_37">
+      <geometry>
+        <mesh filename="meshes/ThinRim_37.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_38">
+      <geometry>
+        <mesh filename="meshes/ThinRim_38.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_39">
+      <geometry>
+        <mesh filename="meshes/ThinRim_39.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_40">
+      <geometry>
+        <mesh filename="meshes/ThinRim_40.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_41">
+      <geometry>
+        <mesh filename="meshes/ThinRim_41.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_42">
+      <geometry>
+        <mesh filename="meshes/ThinRim_42.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_43">
+      <geometry>
+        <mesh filename="meshes/ThinRim_43.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_44">
+      <geometry>
+        <mesh filename="meshes/ThinRim_44.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_45">
+      <geometry>
+        <mesh filename="meshes/ThinRim_45.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_46">
+      <geometry>
+        <mesh filename="meshes/ThinRim_46.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_47">
+      <geometry>
+        <mesh filename="meshes/ThinRim_47.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_48">
+      <geometry>
+        <mesh filename="meshes/ThinRim_48.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_49">
+      <geometry>
+        <mesh filename="meshes/ThinRim_49.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_50">
+      <geometry>
+        <mesh filename="meshes/ThinRim_50.stl" />
+      </geometry>
+    </collision>
+    <collision name="ThinRim_51">
+      <geometry>
+        <mesh filename="meshes/ThinRim_51.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_00_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_00_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_00_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_00_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_00_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_00_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_01_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_01_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_01_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_01_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_01_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_01_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_02_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_02_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_02_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_02_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_02_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_02_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_03_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_03_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_03_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_03_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_03_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_03_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_04_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_04_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_04_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_04_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_04_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_04_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_05_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_05_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_05_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_05_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_05_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_05_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_06_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_06_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_06_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_06_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_06_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_06_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_07_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_07_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_07_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_07_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_07_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_07_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_08_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_08_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_08_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_08_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_08_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_08_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_09_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_09_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_09_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_09_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_09_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_09_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_10_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_10_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_10_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_10_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_10_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_10_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_11_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_11_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_11_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_11_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_11_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_11_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_12_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_12_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_12_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_12_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_12_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_12_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_13_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_13_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_13_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_13_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_13_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_13_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_14_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_14_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_14_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_14_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_14_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_14_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_15_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_15_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_15_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_15_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_15_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_15_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_16_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_16_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_16_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_16_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_16_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_16_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_17_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_17_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_17_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_17_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_17_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_17_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_18_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_18_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_18_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_18_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_18_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_18_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_19_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_19_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_19_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_19_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_19_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_19_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_20_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_20_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_20_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_20_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_20_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_20_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_21_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_21_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_21_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_21_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_21_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_21_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_22_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_22_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_22_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_22_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_22_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_22_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_23_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_23_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_23_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_23_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_23_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_23_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_24_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_24_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_24_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_24_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_24_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_24_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_25_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_25_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_25_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_25_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_25_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_25_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_26_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_26_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_26_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_26_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_26_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_26_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_27_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_27_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_27_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_27_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_27_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_27_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_28_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_28_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_28_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_28_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_28_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_28_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_29_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_29_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_29_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_29_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_29_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_29_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_30_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_30_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_30_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_30_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_30_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_30_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_31_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_31_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_31_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_31_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_31_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_31_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_32_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_32_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_32_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_32_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_32_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_32_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_33_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_33_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_33_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_33_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_33_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_33_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_34_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_34_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_34_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_34_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_34_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_34_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_35_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_35_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_35_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_35_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_35_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_35_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_36_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_36_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_36_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_36_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_36_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_36_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_37_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_37_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_37_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_37_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_37_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_37_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_38_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_38_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_38_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_38_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_38_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_38_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_39_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_39_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_39_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_39_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_39_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_39_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_40_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_40_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_40_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_40_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_40_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_40_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_41_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_41_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_41_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_41_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_41_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_41_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_42_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_42_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_42_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_42_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_42_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_42_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_43_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_43_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_43_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_43_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_43_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_43_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_44_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_44_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_44_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_44_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_44_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_44_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_45_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_45_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_45_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_45_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_45_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_45_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_46_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_46_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_46_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_46_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_46_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_46_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_47_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_47_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_47_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_47_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_47_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_47_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_48_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_48_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_48_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_48_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_48_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_48_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_49_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_49_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_49_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_49_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_49_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_49_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_50_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_50_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_50_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_50_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_50_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_50_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_51_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_51_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_51_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_51_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_51_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_51_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_52_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_52_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_52_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_52_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_52_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_52_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_53_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_53_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_53_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_53_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_53_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_53_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_54_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_54_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_54_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_54_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_54_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_54_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_55_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_55_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_55_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_55_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_55_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_55_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_56_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_56_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_56_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_56_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_56_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_56_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_57_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_57_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_57_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_57_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_57_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_57_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_58_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_58_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_58_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_58_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_58_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_58_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_59_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_59_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_59_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_59_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_59_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_59_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_60_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_60_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_60_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_60_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_60_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_60_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_61_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_61_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_61_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_61_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_61_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_61_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_62_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_62_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_62_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_62_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_62_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_62_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_63_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_63_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_63_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_63_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_63_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_63_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_64_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_64_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_64_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_64_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_64_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_64_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_65_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_65_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_65_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_65_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_65_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_65_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_66_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_66_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_66_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_66_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_66_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_66_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_67_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_67_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_67_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_67_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_67_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_67_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_68_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_68_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_68_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_68_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_68_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_68_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_69_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_69_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_69_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_69_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_69_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_69_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_70_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_70_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_70_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_70_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_70_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_70_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_71_0">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_71_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_71_1">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_71_1.stl" />
+      </geometry>
+    </collision>
+    <collision name="CurvedRib_71_2">
+      <geometry>
+        <mesh filename="meshes/CurvedRib_71_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_00">
+      <geometry>
+        <mesh filename="meshes/SideHandle_00.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_01">
+      <geometry>
+        <mesh filename="meshes/SideHandle_01.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_02">
+      <geometry>
+        <mesh filename="meshes/SideHandle_02.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_03">
+      <geometry>
+        <mesh filename="meshes/SideHandle_03.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_04">
+      <geometry>
+        <mesh filename="meshes/SideHandle_04.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_05">
+      <geometry>
+        <mesh filename="meshes/SideHandle_05.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_06">
+      <geometry>
+        <mesh filename="meshes/SideHandle_06.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_07">
+      <geometry>
+        <mesh filename="meshes/SideHandle_07.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_08">
+      <geometry>
+        <mesh filename="meshes/SideHandle_08.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_09">
+      <geometry>
+        <mesh filename="meshes/SideHandle_09.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_10">
+      <geometry>
+        <mesh filename="meshes/SideHandle_10.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_11">
+      <geometry>
+        <mesh filename="meshes/SideHandle_11.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_12">
+      <geometry>
+        <mesh filename="meshes/SideHandle_12.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_13">
+      <geometry>
+        <mesh filename="meshes/SideHandle_13.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_14">
+      <geometry>
+        <mesh filename="meshes/SideHandle_14.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_15">
+      <geometry>
+        <mesh filename="meshes/SideHandle_15.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_16">
+      <geometry>
+        <mesh filename="meshes/SideHandle_16.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_17">
+      <geometry>
+        <mesh filename="meshes/SideHandle_17.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_18">
+      <geometry>
+        <mesh filename="meshes/SideHandle_18.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_19">
+      <geometry>
+        <mesh filename="meshes/SideHandle_19.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_20">
+      <geometry>
+        <mesh filename="meshes/SideHandle_20.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_21">
+      <geometry>
+        <mesh filename="meshes/SideHandle_21.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_22">
+      <geometry>
+        <mesh filename="meshes/SideHandle_22.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_23">
+      <geometry>
+        <mesh filename="meshes/SideHandle_23.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_24">
+      <geometry>
+        <mesh filename="meshes/SideHandle_24.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_25">
+      <geometry>
+        <mesh filename="meshes/SideHandle_25.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_26">
+      <geometry>
+        <mesh filename="meshes/SideHandle_26.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_27">
+      <geometry>
+        <mesh filename="meshes/SideHandle_27.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_28">
+      <geometry>
+        <mesh filename="meshes/SideHandle_28.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_29">
+      <geometry>
+        <mesh filename="meshes/SideHandle_29.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_30">
+      <geometry>
+        <mesh filename="meshes/SideHandle_30.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_31">
+      <geometry>
+        <mesh filename="meshes/SideHandle_31.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_32">
+      <geometry>
+        <mesh filename="meshes/SideHandle_32.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_33">
+      <geometry>
+        <mesh filename="meshes/SideHandle_33.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_34">
+      <geometry>
+        <mesh filename="meshes/SideHandle_34.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_35">
+      <geometry>
+        <mesh filename="meshes/SideHandle_35.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_36">
+      <geometry>
+        <mesh filename="meshes/SideHandle_36.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_37">
+      <geometry>
+        <mesh filename="meshes/SideHandle_37.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_38">
+      <geometry>
+        <mesh filename="meshes/SideHandle_38.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_39">
+      <geometry>
+        <mesh filename="meshes/SideHandle_39.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_40">
+      <geometry>
+        <mesh filename="meshes/SideHandle_40.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_41">
+      <geometry>
+        <mesh filename="meshes/SideHandle_41.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_42">
+      <geometry>
+        <mesh filename="meshes/SideHandle_42.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_43">
+      <geometry>
+        <mesh filename="meshes/SideHandle_43.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_44">
+      <geometry>
+        <mesh filename="meshes/SideHandle_44.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_45">
+      <geometry>
+        <mesh filename="meshes/SideHandle_45.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_46">
+      <geometry>
+        <mesh filename="meshes/SideHandle_46.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandle_47">
+      <geometry>
+        <mesh filename="meshes/SideHandle_47.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandleRoot_0">
+      <geometry>
+        <mesh filename="meshes/SideHandleRoot_0.stl" />
+      </geometry>
+    </collision>
+    <collision name="SideHandleRoot_2">
+      <geometry>
+        <mesh filename="meshes/SideHandleRoot_2.stl" />
+      </geometry>
+    </collision>
+    <collision name="BrandPanel">
+      <geometry>
+        <mesh filename="meshes/BrandPanel.stl" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

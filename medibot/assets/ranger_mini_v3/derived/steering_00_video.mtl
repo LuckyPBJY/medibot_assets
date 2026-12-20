@@ -1,0 +1,5 @@
+newmtl motor_black
+Kd 0.014 0.015 0.017
+Ks 0.005 0.005 0.005
+Ns 12
+d 1

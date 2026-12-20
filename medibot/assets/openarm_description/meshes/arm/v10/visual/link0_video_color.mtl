@@ -1,0 +1,17 @@
+newmtl motor_black
+Ka 0.15 0.15 0.15
+Kd 0.014 0.015 0.017
+Ks 0.04 0.04 0.04
+Ns 18
+Pm 0
+Pr .65
+d 1
+
+newmtl plastic_white
+Ka 0.15 0.15 0.15
+Kd 0.9 0.89 0.86
+Ks 0.04 0.04 0.04
+Ns 18
+Pm 0
+Pr .65
+d 1

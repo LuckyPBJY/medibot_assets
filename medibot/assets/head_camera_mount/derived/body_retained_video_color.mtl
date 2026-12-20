@@ -1,0 +1,26 @@
+newmtl aluminium
+Ka 0.15 0.15 0.15
+Kd 0.6 0.62 0.64
+Ks 0.55 0.55 0.55
+Ns 100
+Pm 1
+Pr .28
+d 1
+
+newmtl machined_aluminium
+Ka 0.15 0.15 0.15
+Kd 0.36 0.39 0.42
+Ks 0.55 0.55 0.55
+Ns 100
+Pm 1
+Pr .28
+d 1
+
+newmtl plastic_white
+Ka 0.15 0.15 0.15
+Kd 0.9 0.89 0.86
+Ks 0.04 0.04 0.04
+Ns 18
+Pm 0
+Pr .65
+d 1

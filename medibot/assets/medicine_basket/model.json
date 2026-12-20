@@ -1,0 +1,64 @@
+{
+  "parameters": {
+    "length_m": 0.19,
+    "width_m": 0.13,
+    "total_height_m": 0.16,
+    "body_height_m": 0.105,
+    "handle_height_m": 0.055,
+    "handle_outer_width_m": 0.1,
+    "bottom_thickness_m": 0.003,
+    "wall_thickness_m": 0.0025,
+    "handle_depth_m": 0.009,
+    "handle_band_m": 0.003,
+    "reconstruction_revision": 2,
+    "handle_side_y_m": -0.0605,
+    "bottom_length_m": 0.154,
+    "bottom_width_m": 0.094,
+    "bottom_hole_pitch_m": 0.008,
+    "bottom_hole_radius_m": 0.0022,
+    "bottom_blank_radius_m": 0.012,
+    "estimated_mass_kg": 0.12
+  },
+  "bounds_m": [
+    [
+      -0.095,
+      -0.065,
+      0.0
+    ],
+    [
+      0.095,
+      0.065,
+      0.16
+    ]
+  ],
+  "collision_parts": 424,
+  "wall_slots": 72,
+  "handle_location": "one long side, Y=-0.0605 m",
+  "side_label": "side_label.png; approximated visible CECILY PARIS lettering",
+  "shape": "near-oval rim, strongly tapered rolled base, rounded curved ribs",
+  "reference_frames_s": [
+    0,
+    4.2,
+    5.8,
+    6.8,
+    8.8
+  ],
+  "handle_fixed_upright": true,
+  "reference_video": "../../../ti lan.mp4",
+  "bottom_holes_visual_only": true,
+  "mass_is_estimate": true,
+  "clear_inner_top_approx_m": [
+    0.185,
+    0.125
+  ],
+  "usable_floor_approx_m": [
+    0.149,
+    0.089
+  ],
+  "single_rigid_body": true,
+  "sha256": {
+    "medicine_basket.usdc": "bb93970c5f46b2390226e5a3e06062c68ef00c051d44c23512d333985557e6d4",
+    "medicine_basket.urdf": "4cff425a046e270d282fdfcc8a9993c6151816a9dbe4be1d6070cf984e7bba21",
+    "medicine_basket.stl": "20cfb897ec5ebac912120368ebc78ca60781b340a7b7f1d5ab820e9d5b36a766"
+  }
+}

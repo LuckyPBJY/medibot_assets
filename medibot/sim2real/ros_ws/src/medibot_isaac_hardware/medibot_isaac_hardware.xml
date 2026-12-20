@@ -1,0 +1,5 @@
+<library path="medibot_isaac_hardware">
+  <class name="medibot_isaac_hardware/IsaacSystem" type="medibot_isaac_hardware::IsaacSystem" base_class_type="hardware_interface::SystemInterface">
+    <description>Position commands to PhysX, measured state back to ros2_control.</description>
+  </class>
+</library>

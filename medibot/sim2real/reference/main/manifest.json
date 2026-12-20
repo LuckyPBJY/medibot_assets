@@ -1,0 +1,577 @@
+{
+  "hardware_main_commit": "ab9c7b67c577ecfac2c182d27a181b0110514dee",
+  "hardware_worktree_branch": "tactile",
+  "current_urdf_sha256": "4a07b244da0bcbb429b97ea2d5e8194108f9a6a4697822908b6187d7724b8139",
+  "source_snapshots": [
+    {
+      "file": "controllers.yaml",
+      "source": "openarm_ws/src/arm/openarm_ros2/openarm_bringup/config/v10_controllers/openarm_v10_bimanual_controllers.yaml",
+      "sha256": "479c10c7f6cbe878dd0a2a47f35339a43dc2e680c1717be816fca3189fda3e61"
+    },
+    {
+      "file": "hardware.cpp",
+      "source": "openarm_ws/src/arm/openarm_ros2/openarm_hardware/src/v10_simple_hardware.cpp",
+      "sha256": "ba6545ad416e0c3135dafb1bfc2c4cd897cf04c9da244703e38d6dcb90d0a256"
+    },
+    {
+      "file": "hardware.hpp",
+      "source": "openarm_ws/src/arm/openarm_ros2/openarm_hardware/include/openarm_hardware/v10_simple_hardware.hpp",
+      "sha256": "eceb926b3868f04c356b2d4d89616d7f2bafc90c36e4c68a8645056ec3b6c676"
+    },
+    {
+      "file": "gripper_cmd_node.py",
+      "source": "openarm_ws/src/teleop/openarm_vr_ik_teleop/openarm_vr_ik_teleop/gripper_cmd_node.py",
+      "sha256": "68af736bf734d28279f828c620e5e48838fe2589fc1c31254a33b9ad9e7564e0"
+    },
+    {
+      "file": "urdf_utils.py",
+      "source": "openarm_ws/src/teleop/openarm_vr_ik_teleop/openarm_vr_ik_teleop/urdf_utils.py",
+      "sha256": "54436b82d05a8d1d79410f165a0aa0ddfbc7fb7771d93bb502a7fd88027e21dd"
+    },
+    {
+      "file": "ranger_params.hpp",
+      "source": "ranger_base/include/ranger_base/ranger_params.hpp",
+      "submodule_commit": "b6ea21a275ca5e7168130cc6470e61474681d679",
+      "sha256": "e5e6836189904ffcafc8ee9cdfb8f04fc4e19409ff118b9076ea14001b68fb51"
+    },
+    {
+      "file": "ranger_messenger.cpp",
+      "source": "ranger_base/src/ranger_messenger.cpp",
+      "submodule_commit": "b6ea21a275ca5e7168130cc6470e61474681d679",
+      "sha256": "d7a6aaf6449ea1dc491b3a7207a8253c79c3aa9885479bcd8929d410ac51804d"
+    },
+    {
+      "file": "ik_teleop_node.py",
+      "source": "openarm_ws/src/teleop/openarm_vr_ik_teleop/openarm_vr_ik_teleop/ik_teleop_node.py",
+      "sha256": "a1a97066bc68783dfcf7176f04620d25f08b0b6a05be2ab524dc419d2cd891ef"
+    },
+    {
+      "file": "geometry_utils.py",
+      "source": "openarm_ws/src/teleop/openarm_vr_ik_teleop/openarm_vr_ik_teleop/geometry_utils.py",
+      "sha256": "3a7bcefe277430323f7c711393a05707c7b71b5f8a8e351b6233e6e94cdc4f7c"
+    },
+    {
+      "file": "base_controller.yaml",
+      "source": "openarm_ws/src/chassis/rbm_base_control/config/base_controller.yaml",
+      "sha256": "de1d894e5dc577bf2851b376d836a3af6088f1f89ecb0b9b612f2de2c27f97e8"
+    },
+    {
+      "file": "base_controller.py",
+      "source": "openarm_ws/src/chassis/rbm_base_control/rbm_base_control/base_controller.py",
+      "sha256": "9d51cb5b784436e9ec45fbc40903919dc07c3aec9099c5a20a9a0d5d53a74a73"
+    },
+    {
+      "file": "dm_motor_constants.hpp",
+      "source": "openarm_ws/src/arm/openarm_can/include/openarm/damiao_motor/dm_motor_constants.hpp",
+      "sha256": "b11a85fb98fb6c13a66983a7b769faf8fb10159c8d6030167e4f381e063b0f9c"
+    },
+    {
+      "file": "arm_joint_limits.yaml",
+      "source": "openarm_ws/src/arm/openarm_description/config/arm/v10/joint_limits.yaml",
+      "sha256": "8aba7342392fcfedfb7880f70424c56049ade951e13ab71a7adaa06acfaf9d9c"
+    },
+    {
+      "file": "hand.xacro",
+      "source": "openarm_ws/src/arm/openarm_description/urdf/ee/openarm_hand.xacro",
+      "sha256": "3a597092661ab98a1c466d57c017e504d642f13479596ef3eda2385eaadb4600"
+    },
+    {
+      "file": "xr_bridge_node.py",
+      "source": "openarm_ws/src/teleop/openarm_xr_bridge/openarm_xr_bridge/xr_bridge_node.py",
+      "sha256": "0b8725f5a6edf3ce00339d46035d54e7447d2f0483b5d931e1474acbfbcf20d6"
+    },
+    {
+      "file": "arm_inertials.yaml",
+      "source": "openarm_ws/src/arm/openarm_description/config/arm/v10/inertials.yaml",
+      "sha256": "16e6b0f57ab9ac51381cb736517987a7b94afede68966dd0bac626188864a2c8"
+    },
+    {
+      "file": "hand_inertials.yaml",
+      "source": "openarm_ws/src/arm/openarm_description/config/hand/openarm_hand/inertials.yaml",
+      "sha256": "0fa6137ac35bf09f1e618ade2023e03f5fdce6f0a99af2b7c52b2efb20771bd4"
+    },
+    {
+      "file": "arm_macro.xacro",
+      "source": "openarm_ws/src/arm/openarm_description/urdf/arm/openarm_macro.xacro",
+      "sha256": "0cb79c61e94ddc546ab333150d49f495bc9f9e97c7812830265d1a5c912aa752"
+    }
+  ],
+  "joints": [
+    {
+      "name": "fr_steering_joint",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "fr_steering_link",
+      "origin": {
+        "xyz": "0.247 -0.185 -0.1",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "limit": {
+        "lower": "-2.1",
+        "upper": "2.1",
+        "effort": "5",
+        "velocity": "6.28"
+      },
+      "mimic": null
+    },
+    {
+      "name": "fr_wheel_joint",
+      "type": "continuous",
+      "parent": "fr_steering_link",
+      "child": "fr_wheel_link",
+      "origin": {
+        "xyz": "0 0 -0.12",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "20",
+        "velocity": "19.93"
+      },
+      "mimic": null
+    },
+    {
+      "name": "fl_steering_wheel_joint",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "fl_steering_wheel_link",
+      "origin": {
+        "xyz": "0.247 0.185 -0.1",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "limit": {
+        "lower": "-2.1",
+        "upper": "2.1",
+        "effort": "5",
+        "velocity": "6.28"
+      },
+      "mimic": null
+    },
+    {
+      "name": "fl_wheel_joint",
+      "type": "continuous",
+      "parent": "fl_steering_wheel_link",
+      "child": "fl_wheel_link",
+      "origin": {
+        "xyz": "0 0 -0.12",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "20",
+        "velocity": "19.93"
+      },
+      "mimic": null
+    },
+    {
+      "name": "rl_steering_wheel_joint",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "rl_steering_wheel_link",
+      "origin": {
+        "xyz": "-0.247 0.185 -0.1",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "limit": {
+        "lower": "-2.1",
+        "upper": "2.1",
+        "effort": "5",
+        "velocity": "6.28"
+      },
+      "mimic": null
+    },
+    {
+      "name": "rl_wheel_joint",
+      "type": "continuous",
+      "parent": "rl_steering_wheel_link",
+      "child": "rl_wheel_link",
+      "origin": {
+        "xyz": "0 0 -0.12",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "20",
+        "velocity": "19.93"
+      },
+      "mimic": null
+    },
+    {
+      "name": "rr_steering_wheel_joint",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "rr_steering_wheel_link",
+      "origin": {
+        "xyz": "-0.247 -0.185 -0.1",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "limit": {
+        "lower": "-2.1",
+        "upper": "2.1",
+        "effort": "5",
+        "velocity": "6.28"
+      },
+      "mimic": null
+    },
+    {
+      "name": "rr_wheel_joint",
+      "type": "continuous",
+      "parent": "rr_steering_wheel_link",
+      "child": "rr_wheel_link",
+      "origin": {
+        "xyz": "0 0 -0.12",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "20",
+        "velocity": "19.93"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_joint1",
+      "type": "revolute",
+      "parent": "openarm_left_link0",
+      "child": "openarm_left_link1",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 0 0.0626617076326"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "effort": "40",
+        "lower": "-3.490659",
+        "upper": "1.3962629999999998",
+        "velocity": "16.754666"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_joint2",
+      "type": "revolute",
+      "parent": "openarm_left_link1",
+      "child": "openarm_left_link2",
+      "origin": {
+        "rpy": "-1.57079632679 0 0",
+        "xyz": "-0.0301778783959 0 0.0601552393273"
+      },
+      "axis": "-1 0 0",
+      "limit": {
+        "effort": "40",
+        "lower": "-3.3161253267948965",
+        "upper": "0.17453267320510335",
+        "velocity": "16.754666"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_joint3",
+      "type": "revolute",
+      "parent": "openarm_left_link2",
+      "child": "openarm_left_link3",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0.0301778783959 0 0.0664214100906"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "effort": "27",
+        "lower": "-1.570796",
+        "upper": "1.570796",
+        "velocity": "5.445426"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_joint4",
+      "type": "revolute",
+      "parent": "openarm_left_link3",
+      "child": "openarm_left_link4",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "-0 0.0315815006468 0.154147800776"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "27",
+        "lower": "0.0",
+        "upper": "2.443461",
+        "velocity": "5.445426"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_joint5",
+      "type": "revolute",
+      "parent": "openarm_left_link4",
+      "child": "openarm_left_link5",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 -0.0315815006468 0.0957470892626"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "effort": "7",
+        "lower": "-1.570796",
+        "upper": "1.570796",
+        "velocity": "20.943946"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_joint6",
+      "type": "revolute",
+      "parent": "openarm_left_link5",
+      "child": "openarm_left_link6",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0.0375970245796 0 0.120811772316"
+      },
+      "axis": "1 0 0",
+      "limit": {
+        "effort": "7",
+        "lower": "-0.785398",
+        "upper": "0.785398",
+        "velocity": "20.943946"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_joint7",
+      "type": "revolute",
+      "parent": "openarm_left_link6",
+      "child": "openarm_left_link7",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "-0.0375970245796 0 0"
+      },
+      "axis": "0 -1 0",
+      "limit": {
+        "effort": "7",
+        "lower": "-1.570796",
+        "upper": "1.570796",
+        "velocity": "20.943946"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_joint1",
+      "type": "revolute",
+      "parent": "openarm_right_link0",
+      "child": "openarm_right_link1",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 0 0.0626617076326"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "effort": "40",
+        "lower": "-1.396263",
+        "upper": "3.490659",
+        "velocity": "16.754666"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_joint2",
+      "type": "revolute",
+      "parent": "openarm_right_link1",
+      "child": "openarm_right_link2",
+      "origin": {
+        "rpy": "1.57079632679 0 0",
+        "xyz": "-0.0301778783959 0 0.0601552393273"
+      },
+      "axis": "-1 0 0",
+      "limit": {
+        "effort": "40",
+        "lower": "-0.17453267320510335",
+        "upper": "3.3161253267948965",
+        "velocity": "16.754666"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_joint3",
+      "type": "revolute",
+      "parent": "openarm_right_link2",
+      "child": "openarm_right_link3",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0.0301778783959 0 0.0664214100906"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "effort": "27",
+        "lower": "-1.570796",
+        "upper": "1.570796",
+        "velocity": "5.445426"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_joint4",
+      "type": "revolute",
+      "parent": "openarm_right_link3",
+      "child": "openarm_right_link4",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "-0 0.0315815006468 0.154147800776"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "27",
+        "lower": "0.0",
+        "upper": "2.443461",
+        "velocity": "5.445426"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_joint5",
+      "type": "revolute",
+      "parent": "openarm_right_link4",
+      "child": "openarm_right_link5",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 -0.0315815006468 0.0957470892626"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "effort": "7",
+        "lower": "-1.570796",
+        "upper": "1.570796",
+        "velocity": "20.943946"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_joint6",
+      "type": "revolute",
+      "parent": "openarm_right_link5",
+      "child": "openarm_right_link6",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0.0375970245796 0 0.120811772316"
+      },
+      "axis": "1 0 0",
+      "limit": {
+        "effort": "7",
+        "lower": "-0.785398",
+        "upper": "0.785398",
+        "velocity": "20.943946"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_joint7",
+      "type": "revolute",
+      "parent": "openarm_right_link6",
+      "child": "openarm_right_link7",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "-0.0375970245796 0 0"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "7",
+        "lower": "-1.570796",
+        "upper": "1.570796",
+        "velocity": "20.943946"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_finger_joint1",
+      "type": "prismatic",
+      "parent": "openarm_left_hand",
+      "child": "openarm_left_right_finger",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 -0.00601552393273 0.0150388098318"
+      },
+      "axis": "0 -1 0",
+      "limit": {
+        "effort": "333",
+        "lower": "0",
+        "upper": "0.0441138421734",
+        "velocity": "10.0258732212"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_left_finger_joint2",
+      "type": "prismatic",
+      "parent": "openarm_left_hand",
+      "child": "openarm_left_left_finger",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 0.00601552393273 0.0150388098318"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "333",
+        "lower": "0",
+        "upper": "0.0441138421734",
+        "velocity": "10.0258732212"
+      },
+      "mimic": {
+        "joint": "openarm_left_finger_joint1",
+        "multiplier": "1.0",
+        "offset": "0.0"
+      }
+    },
+    {
+      "name": "openarm_right_finger_joint1",
+      "type": "prismatic",
+      "parent": "openarm_right_hand",
+      "child": "openarm_right_right_finger",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 -0.00601552393273 0.0150388098318"
+      },
+      "axis": "0 -1 0",
+      "limit": {
+        "effort": "333",
+        "lower": "0",
+        "upper": "0.0441138421734",
+        "velocity": "10.0258732212"
+      },
+      "mimic": null
+    },
+    {
+      "name": "openarm_right_finger_joint2",
+      "type": "prismatic",
+      "parent": "openarm_right_hand",
+      "child": "openarm_right_left_finger",
+      "origin": {
+        "rpy": "0 0 0",
+        "xyz": "0 0.00601552393273 0.0150388098318"
+      },
+      "axis": "0 1 0",
+      "limit": {
+        "effort": "333",
+        "lower": "0",
+        "upper": "0.0441138421734",
+        "velocity": "10.0258732212"
+      },
+      "mimic": {
+        "joint": "openarm_right_finger_joint1",
+        "multiplier": "1.0",
+        "offset": "0.0"
+      }
+    }
+  ],
+  "calibration_pending": [
+    "Driver wheel track 364 mm versus current model wheel track 370 mm.",
+    "Current arm geometry scaled from source; unify calibrated kinematics before real deployment.",
+    "Chassis, arm and gripper dynamics not identified from hardware."
+  ],
+  "scope": "Dual arms, physical grippers and free Ranger chassis; no pi0.5 integration.",
+  "original_urdf_sha256": "f1cdb49514bf4e384b27dc0df5190396b1a7c26623c7f869cde4e7bef4b0809d",
+  "visual_update_report": "analysis/materials/video_color_match/color_match.json"
+}

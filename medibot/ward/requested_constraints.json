@@ -1,0 +1,33 @@
+{
+  "units": "metres, floor Z=0",
+  "mattress_top_strictly_below_m": 0.4,
+  "bed_boards_exempt": true,
+  "bedside_cabinet_top_max_m": 0.5,
+  "IV_stand_total_top_max_m": 1.0,
+  "independent_medicine_cabinet_top_max_m": 1.0,
+  "rack_and_cabinet_tiers": 2,
+  "medicine_bottle_max_diameter_m": 0.05,
+  "medicine_carton_width_range_m": [
+    0.02,
+    0.03
+  ],
+  "hooks": "mouths face outward from the central pole",
+  "stand_position": "close to patient and bedside cabinet, without solid interpenetration",
+  "patient_arms": "relaxed alongside torso; forearms and palms on duvet, not folded over chest",
+  "near_IV_bedside_countertop": "empty; nurse-call handset clipped to bed rail",
+  "monitor_trolley": "relocated from bedside/IV bay to west-wall equipment bay (-2.65,0.50)m, with clear entry and visitor-chair access",
+  "bed_label": "Medibot",
+  "interaction_physics": {
+    "IV_stand": "fixed; movement not required",
+    "cabinet_doors_and_drawers": "closed and fixed; opening not required",
+    "medicine_cartons_and_bottles": "independent dynamic rigid bodies for robot interaction",
+    "cabinet_nightstand_and_stand_collision": "compound per-part collision; preserve shelf openings and hook mouths"
+  },
+  "environment_collision": {
+    "floor_and_corridor": "continuous fixed solid collision; no seam gaps",
+    "walls_ceiling_window": "solid fixed collision, sealed window aperture",
+    "doorway": "remain unobstructed for robot passage",
+    "furniture": "preserve actual cavities and rail gaps",
+    "posed_patient_bedding_curtain": "fixed contact surfaces; no deformable simulation"
+  }
+}

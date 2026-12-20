@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="dji_power_1000_v2_approximate">
+  <link name="power_station_link">
+    <inertial>
+      <origin xyz="0 0 0.115" rpy="0 0 0" />
+      <mass value="14.2" />
+      <inertia ixx="0.12250458333333335" iyy="0.3000980666666667" izz="0.29740598333333335" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/dji_power_1000_v2_visual.obj" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision name="Lower_case_0">
+      <origin xyz="0 0 0.091" rpy="0 0 0" />
+      <geometry>
+        <box size="0.444 0.211 0.17" />
+      </geometry>
+    </collision>
+    <collision name="Upper_central_case_1">
+      <origin xyz="0 0 0.196" rpy="0 0 0" />
+      <geometry>
+        <box size="0.344 0.211 0.04" />
+      </geometry>
+    </collision>
+    <collision name="Front_upper_fascia_2">
+      <origin xyz="0 -0.092 0.194" rpy="0 0 0" />
+      <geometry>
+        <box size="0.444 0.027 0.044" />
+      </geometry>
+    </collision>
+    <collision name="Front_top_handle_rail_3">
+      <origin xyz="0 -0.102 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.424 0.021 0.02" />
+      </geometry>
+    </collision>
+    <collision name="Rear_upper_fascia_4">
+      <origin xyz="0 0.092 0.194" rpy="0 0 0" />
+      <geometry>
+        <box size="0.444 0.027 0.044" />
+      </geometry>
+    </collision>
+    <collision name="Rear_top_handle_rail_5">
+      <origin xyz="0 0.102 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.424 0.021 0.02" />
+      </geometry>
+    </collision>
+    <collision name="Left_carrying_crossbar_6">
+      <origin xyz="-0.212 0 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.225 0.02" />
+      </geometry>
+    </collision>
+    <collision name="Right_carrying_crossbar_7">
+      <origin xyz="0.212 0 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.024 0.225 0.02" />
+      </geometry>
+    </collision>
+    <collision name="Rubber_foot_8">
+      <origin xyz="-0.166 -0.077 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.043 0.036 0.006" />
+      </geometry>
+    </collision>
+    <collision name="Rubber_foot_9">
+      <origin xyz="-0.166 0.077 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.043 0.036 0.006" />
+      </geometry>
+    </collision>
+    <collision name="Rubber_foot_10">
+      <origin xyz="0.166 -0.077 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.043 0.036 0.006" />
+      </geometry>
+    </collision>
+    <collision name="Rubber_foot_11">
+      <origin xyz="0.166 0.077 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.043 0.036 0.006" />
+      </geometry>
+    </collision>
+    <collision name="Front_lower_inset_12">
+      <origin xyz="0 -0.1085 0.045" rpy="0 0 0" />
+      <geometry>
+        <box size="0.402 0.007 0.065" />
+      </geometry>
+    </collision>
+    <collision name="Rear_cover_13">
+      <origin xyz="0 0.1085 0.091" rpy="0 0 0" />
+      <geometry>
+        <box size="0.418 0.007 0.17" />
+      </geometry>
+    </collision>
+    <collision name="Front_control_panel_border_14">
+      <origin xyz="0 -0.106 0.152" rpy="0 0 0" />
+      <geometry>
+        <box size="0.39 0.01 0.111" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

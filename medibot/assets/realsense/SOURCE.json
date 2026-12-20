@@ -1,0 +1,53 @@
+{
+  "downloaded_at_utc": "2026-11-06T16:36:16.201911+00:00",
+  "repository": "https://github.com/realsenseai/realsense-ros",
+  "commit": "7a87097c499e3b0b69518d54a8e7a9ac1924e87c",
+  "upstream_mesh_path": "realsense2_description/meshes/",
+  "license": "Apache-2.0",
+  "D435i_mesh_policy": "Official _d435i.urdf.xacro reuses sensor_d435 and d435.dae, adding nominal gyro/accelerometer frames.",
+  "source_STLs_and_DAE_unmodified": true,
+  "D405_derived_visual": "Same mesh geometry, cosmetic aluminum/black optic material groups only.",
+  "inertia_policy": "Manufacturer nominal masses 60g/75g, uniform box inertia estimates; upstream Xacro inertia is marked unreliable.",
+  "sources": [
+    "https://github.com/realsenseai/realsense-ros/tree/7a87097c499e3b0b69518d54a8e7a9ac1924e87c/realsense2_description",
+    "https://docs.isaacsim.omniverse.nvidia.com/5.1.0/sensors/isaacsim_sensors_camera_depth.html",
+    "https://docs.isaacsim.omniverse.nvidia.com/latest/assets/usd_assets_depth_sensors.html",
+    "https://www.realsenseai.com/wp-content/uploads/2023/07/Intel-RealSense-D400-Series-Datasheet-July-2023.pdf"
+  ],
+  "files": [
+    {
+      "file": "meshes/d405.stl",
+      "bytes": 194684,
+      "sha256": "a248f41149d12b28311829feecbe7a80cf1481fd05e0f5df2c4c7ecd556edd48"
+    },
+    {
+      "file": "meshes/d435.dae",
+      "bytes": 15782439,
+      "sha256": "42f3b66f47a1f8f425a2e4dc07c1d9c283183167d8441f520a15623d98f9bf78"
+    },
+    {
+      "file": "upstream/_d405.urdf.xacro",
+      "sha256": "81118e87388c06e4cf1b3dc8b114096de21c1b235bd283dafad84d2bd97aebb1"
+    },
+    {
+      "file": "upstream/_d435.urdf.xacro",
+      "sha256": "ae3f57e8d38b3a6d5cc9de059e4afe545e4b895717d638b75d2ad0642cfb7f1b"
+    },
+    {
+      "file": "upstream/_d435i.urdf.xacro",
+      "sha256": "eda8f0dcf1ca6fb88179cfc8415942dc98b71de9ba50bbeb5cb60d9f09b86602"
+    },
+    {
+      "file": "upstream/_d435i_imu_modules.urdf.xacro",
+      "sha256": "adde35b74c532d160a9346be2802d832a3d54967a54f81d994a70be1a71a6bda"
+    },
+    {
+      "file": "upstream/_materials.urdf.xacro",
+      "sha256": "cd8a4b4ab488b57855318e68226329a80310ee45e3aa489dd75222f2c607d005"
+    },
+    {
+      "file": "upstream/_usb_plug.urdf.xacro",
+      "sha256": "22531ecdc0b09aa3ab4408641432617b000618933e98dc2f488ac31b88c8ad79"
+    }
+  ]
+}

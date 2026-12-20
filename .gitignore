@@ -1,0 +1,17 @@
+/medibot/analysis/
+/medibot/sim2real/ros_ws/build/
+/medibot/sim2real/ros_ws/install/
+/medibot/sim2real/ros_ws/log/
+/medibot/ward/floor_output/
+/medibot/ward/output/
+/medibot/ward/versions/
+__pycache__/
+.venv/
+venv/
+.cache/
+*.pyc
+*.blend1
+*.log
+*.mp4
+.env
+.env.*

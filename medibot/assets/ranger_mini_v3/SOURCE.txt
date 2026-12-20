@@ -1,0 +1,29 @@
+Ranger Mini 3.0 (ranger_mini_v3)
+
+Hardware selection: Medibot_openarm/README.md specifies AgileX Ranger Mini 3.0
+and ranger_mini_v3.launch.py. The hardware repository does not bundle chassis CAD.
+
+Official geometry repository:
+https://github.com/agilexrobotics/ugv_gazebo_sim
+Pinned commit: 27633a956c845903ee630538afeb17fe70afdd84
+Upstream directory: ranger_mini/ranger_mini_v3/
+meshes/: original ranger_base.dae, steering_wheel.dae, wheel_v3.dae
+upstream/ranger_mini.xacro: unchanged vendor reference
+derived/: metre-normalized OBJ visuals and convex STL contact geometry
+
+Official product reference:
+https://global.agilex.ai/products/ranger-mini-3
+Nominal dimensions 720 x 500 x 345 mm; wheelbase 494 mm; wheel track 370 mm;
+nominal chassis mass 73 kg. CAD bumper/connector protrusions extend beyond the
+720 mm housing. CAD overall height and the product nominal height differ.
+
+Conversion and deliberate corrections are recorded in
+../../analysis/ranger_mini_v3_replacement/replacement.json.
+Generator: ../../scripts/replace_ranger_mini_v3.py
+Payload mounting plane uses the user's 325 mm floor-to-rail measurement.
+Thin mounting strips, mass distribution, inertias and collision compounds are
+simulation approximations, not additional manufacturer CAD or identified dynamics.
+
+资产整理：derived/仅保留最终URDF引用的网格和材质。原始CAD/官方源文件保留；
+旧未着色副本、未缩放碰撞副本和生成缓存已清理。重建时先运行对应安装/转换脚本，
+再运行 match_robot_video_colors.py 恢复最终视频配色；历史派生文件路径不再代表当前目录内容。
